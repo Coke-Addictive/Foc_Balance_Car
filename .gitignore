@@ -1,0 +1,29 @@
+# 操作系统产生的文件
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# 本机临时文件与未共享的采集记录
+/Local/
+*.tmp
+*.swp
+~$*
+
+# Keil 用户布局和常用构建产物，保留工程、选项和源文件
+/Firmware/**/*.uvguix.*
+/Firmware/**/*.uvgui.*
+/Firmware/**/*.build_log.htm
+/Firmware/**/*.axf
+/Firmware/**/*.o
+/Firmware/**/*.crf
+/Firmware/**/*.d
+/Firmware/**/*.lst
+/Firmware/**/*.map
+
+# 电脑端工具的本地环境和缓存
+/Tools/**/.venv/
+/Tools/**/__pycache__/
+/Tools/**/.pytest_cache/
+/Tools/**/node_modules/
+.env
+.env.local
