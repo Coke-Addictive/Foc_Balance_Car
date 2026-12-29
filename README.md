@@ -4,20 +4,22 @@
 
 **当前阶段**　需求讨论与方案设计。车型、芯片、电机、板卡划分和控制参数均待团队确认。预留的目录可以按方案调整。
 
-## 新成员从这里开始
-
-1. 阅读 [第一版需求与方案](Docs/Requirements/需求与方案.md)，确定第一台样车要完成的动作和验收条件。
-2. 对照 [系统架构](Docs/Architecture/) 和 [接口约定](Docs/Interface/接口约定.md)，确认自己负责的模块从哪里接收输入、输出给谁。
-3. 在 [Issues](https://github.com/Coke-Addictive/Foc_Balance_Car/issues) 里认领任务，按 [协作指南](CONTRIBUTING.md) 创建分支、提交修改、发起评审。
-
 ## 目录导航
 
-| 目录 | 放什么 | 首批工作 |
-| --- | --- | --- |
-| [Docs](Docs/) | 需求、接口、算法说明、资料和测试记录 | 统一车体方向、单位和验收标准 |
-| [Hardware](Hardware/) | 可编辑的原理图与 PCB、BOM、公共器件库 | 确定供电、主控、电机驱动和传感器的连接 |
-| [Firmware](Firmware/) | 板级支持、器件驱动、控制算法与应用逻辑 | 确认编译目标和各模块输入输出 |
-| [Mechanical](Mechanical/) | 总装模型、零件和加工图 | 统一车体坐标、板框和安装孔位 |
-| [Tools](Tools/) | 上位机、参数标定和数据分析脚本 | 确定联调需要采集的信号与格式 |
+| 目录 | 常用入口 |
+| --- | --- |
+| [Docs](Docs/) | [项目介绍与验收条件](Docs/项目介绍.md) · [系统架构](Docs/系统架构.md) · [硬件设计](Docs/硬件设计.md) · [软件设计](Docs/软件设计.md) · [调试记录](Docs/调试记录.md) |
+| [Hardware](Hardware/) | [RevA](Hardware/RevA/) 直接放 EDA 工程、BOM 和原理图 PDF。[Library](Hardware/Library/) 放共用符号、封装和器件模型。 |
+| [Firmware](Firmware/) | [Keil 工程](Firmware/Project/) · [板级支持](Firmware/BSP/) · [器件驱动](Firmware/Drivers/) · [控制算法](Firmware/Control/) · [应用逻辑](Firmware/App/) |
+| [Mechanical](Mechanical/) | [零件与加工图](Mechanical/Parts/) · [总装模型与装配图](Mechanical/Assembly/) |
+| [Tools](Tools/) | [上位机](Tools/UpperComputer/) · [参数标定和数据分析脚本](Tools/Scripts/) |
 
-完成一次验证后，在 [联调记录](Docs/Test/联调记录.md) 里写明板卡版次、固件提交号、装配条件、实测值和结论，方便其他人复现。
+## 技术资料
+
+- [Algorithm](Docs/Algorithm/) 放控制原理、公式推导、参数和验证依据。
+- [Datasheet](Docs/Datasheet/) 按型号、文档版本和厂商链接整理器件资料。
+- [Reference](Docs/Reference/) 放参考设计和学习资料，注明来源与许可。
+
+## 参与开发
+
+先看[项目介绍](Docs/项目介绍.md)和[系统架构](Docs/系统架构.md)，再到 [Issues](https://github.com/Coke-Addictive/Foc_Balance_Car/issues) 认领任务，按[协作指南](CONTRIBUTING.md)提交修改。完成验证后，在[调试记录](Docs/调试记录.md)中写明板卡版次、固件提交号、装配条件、实测值和结论。

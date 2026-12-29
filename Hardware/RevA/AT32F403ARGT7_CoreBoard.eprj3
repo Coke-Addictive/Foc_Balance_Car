@@ -1,0 +1,114 @@
+{
+  "name": "AT32F403ARGT7_CoreBoard",
+  "owner_uuid": "0819f05c4eef4c71ace90d822a990e87",
+  "creator_uuid": "0819f05c4eef4c71ace90d822a990e87",
+  "created_at": "2026-12-18 15:50:44",
+  "updated_at": "2026-12-18 15:50:44",
+  "modifier_uuid": "0819f05c4eef4c71ace90d822a990e87",
+  "content": "",
+  "archive": false,
+  "cbb_project": 0,
+  "thumb": "",
+  "ticket": 1,
+  "g_ticket": 1,
+  "boards": [],
+  "block_symbol_attrs_groups": {},
+  "default_sheet": "1c54558bf90d4e7a",
+  "branch_uuid": "",
+  "pcb_count": 0,
+  "format": "folder",
+  "profile": {
+    "boards": {
+      "d54747ec8dfc898e": {
+        "uuid": "d54747ec8dfc898e",
+        "title": "Board1",
+        "zIndex": 1
+      }
+    },
+    "schematics": {
+      "34c6fe58e32270a4": {
+        "uuid": "34c6fe58e32270a4",
+        "name": "Schematic1",
+        "board": "d54747ec8dfc898e",
+        "source": "",
+        "version": "1798507234554",
+        "updateTime": 1798507234554
+      }
+    },
+    "sheets": {
+      "d41a89855f53bb9e": {
+        "uuid": "d41a89855f53bb9e",
+        "title": "MCU最小系统",
+        "schematic_uuid": "34c6fe58e32270a4",
+        "zIndex": 1,
+        "source": "",
+        "version": "1798507234554",
+        "updateTime": 1798507234554
+      },
+      "ddffdeaeffbf25ab": {
+        "uuid": "ddffdeaeffbf25ab",
+        "title": "USB电路",
+        "schematic_uuid": "34c6fe58e32270a4",
+        "zIndex": 3,
+        "source": "",
+        "version": "1798444312881",
+        "updateTime": 1798444312881
+      },
+      "03014e7ac98c91fc": {
+        "uuid": "03014e7ac98c91fc",
+        "title": "电源及外部接口",
+        "schematic_uuid": "34c6fe58e32270a4",
+        "zIndex": 2,
+        "source": "",
+        "version": "1798200537548",
+        "updateTime": 1798200537548
+      }
+    },
+    "pcbs": {
+      "b9053a56d9f57599": {
+        "uuid": "b9053a56d9f57599",
+        "title": "PCB1",
+        "board": "d54747ec8dfc898e",
+        "parent_uuid": "",
+        "source": "",
+        "version": "1797748919201",
+        "updateTime": 1797748919201
+      }
+    },
+    "panels": {
+      "9ac017b1adb4cc78": {
+        "uuid": "9ac017b1adb4cc78",
+        "title": "Panel1",
+        "zIndex": null
+      }
+    },
+    "blockSymbols": {},
+    "owner": {
+      "uuid": "0819f05c4eef4c71ace90d822a990e87"
+    },
+    "simSchematics": {},
+    "simulations": {}
+  },
+  "config": {
+    "defaultSheet": "1c54558bf90d4e7a",
+    "settings": {
+      "UNIVERSAL": {
+        "dataType": "UNIVERSAL",
+        "data": {
+          "allowLibRename": true,
+          "defaultNetName": true,
+          "wireMultipleNet": true,
+          "netFlagCrossLayerConnection": true,
+          "netLabelCrossPageConnection": true,
+          "busGenerateNetClass": true,
+          "relevanceDisplayRow": "SINGLE",
+          "relevanceBelongSchPage": "NAME",
+          "relevanceLocation": "ZONE",
+          "multipartCrossLayer": true,
+          "nonElectronicAddIntoBom": false,
+          "nonElectronicUpdatePcb": false
+        }
+      }
+    }
+  }
+}
