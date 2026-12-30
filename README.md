@@ -20,6 +20,15 @@
 - [Datasheet](Docs/Datasheet/) 按型号、文档版本和厂商链接整理器件资料。
 - [Reference](Docs/Reference/) 放参考设计和学习资料，注明来源与许可。
 
+## 开源项目参考
+
+我们参考了手工饭（ShouGongFan）开源的 **Mini FOC 无刷平衡车 V2.0**。
+
+- **立创开源硬件平台（原理图、PCB、物料清单）**\
+  <https://oshwhub.com/nokia82/mini_balancecar>
+- **Gitee（程序源码）**\
+  <https://gitee.com/handmade-rice/Mini_BalanceCar_V2.0>
+
 ## 参与开发
 
 先看[项目介绍](Docs/项目介绍.md)和[系统架构](Docs/系统架构.md)，再到 [Issues](https://github.com/Coke-Addictive/Foc_Balance_Car/issues) 认领任务，按[协作指南](CONTRIBUTING.md)提交修改。完成验证后，在[调试记录](Docs/调试记录.md)中写明板卡版次、固件提交号、装配条件、实测值和结论。
