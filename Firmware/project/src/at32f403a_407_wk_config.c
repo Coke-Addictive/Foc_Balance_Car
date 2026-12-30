@@ -52,8 +52,9 @@
 /**
   * @brief  system clock config program
   * @note   the system clock is configured as follow:
-  *         system clock (sclk)   = hick / 12 * pll_mult
-  *         system clock source   = HICK_VALUE
+  *         system clock (sclk)   = hext * pll_mult
+  *         system clock source   = HEXT_VALUE
+  *         - hext                = HEXT_VALUE
   *         - sclk                = 240000000
   *         - ahbdiv              = 1
   *         - ahbclk              = 240000000
@@ -61,7 +62,7 @@
   *         - apb1clk             = 120000000
   *         - apb2div             = 2
   *         - apb2clk             = 120000000
-  *         - pll_mult            = 60
+  *         - pll_mult            = 30
   *         - pll_range           = GT72MHZ (greater than 72 mhz)
   * @param  none
   * @retval none
@@ -71,11 +72,37 @@ void wk_system_clock_config(void)
   /* reset crm */
   crm_reset();
 
+  /* enable pwc periph clock */
+  crm_periph_clock_enable(CRM_PWC_PERIPH_CLOCK, TRUE);
+  /* enable battery powered domain access */
+  pwc_battery_powered_domain_access(TRUE);
+
+  /* check lext enabled or not */
+  if(crm_flag_get(CRM_LEXT_STABLE_FLAG) == RESET)
+  {
+    crm_clock_source_enable(CRM_CLOCK_SOURCE_LEXT, TRUE);
+    while(crm_flag_get(CRM_LEXT_STABLE_FLAG) == RESET)
+    {
+    }
+  }
+  /* disable battery powered domain access */
+  pwc_battery_powered_domain_access(FALSE);
+  /* disable pwc periph clock */
+  crm_periph_clock_enable(CRM_PWC_PERIPH_CLOCK, FALSE);
+
   /* enable lick */
   crm_clock_source_enable(CRM_CLOCK_SOURCE_LICK, TRUE);
 
   /* wait till lick is ready */
   while(crm_flag_get(CRM_LICK_STABLE_FLAG) != SET)
+  {
+  }
+
+  /* enable hext */
+  crm_clock_source_enable(CRM_CLOCK_SOURCE_HEXT, TRUE);
+
+  /* wait till hext is ready */
+  while(crm_hext_stable_wait() == ERROR)
   {
   }
 
@@ -88,7 +115,7 @@ void wk_system_clock_config(void)
   }
 
   /* config pll clock resource */
-  crm_pll_config(CRM_PLL_SOURCE_HICK, CRM_PLL_MULT_60, CRM_PLL_OUTPUT_RANGE_GT72MHZ);
+  crm_pll_config(CRM_PLL_SOURCE_HEXT, CRM_PLL_MULT_30, CRM_PLL_OUTPUT_RANGE_GT72MHZ);
 
   /* enable pll */
   crm_clock_source_enable(CRM_CLOCK_SOURCE_PLL, TRUE);
@@ -132,6 +159,9 @@ void wk_system_clock_config(void)
   */
 void wk_periph_clock_config(void)
 {
+  /* enable crc periph clock */
+  crm_periph_clock_enable(CRM_CRC_PERIPH_CLOCK, TRUE);
+
   /* enable iomux periph clock */
   crm_periph_clock_enable(CRM_IOMUX_PERIPH_CLOCK, TRUE);
 
@@ -140,6 +170,9 @@ void wk_periph_clock_config(void)
 
   /* enable gpioc periph clock */
   crm_periph_clock_enable(CRM_GPIOC_PERIPH_CLOCK, TRUE);
+
+  /* enable gpiod periph clock */
+  crm_periph_clock_enable(CRM_GPIOD_PERIPH_CLOCK, TRUE);
 
   /* enable tmr1 periph clock */
   crm_periph_clock_enable(CRM_TMR1_PERIPH_CLOCK, TRUE);

@@ -3,15 +3,19 @@
 <title>Static Call Graph - [.\objects\AT32F403ARGT7_WorkBench.axf]</title></head>
 <body><HR>
 <H1>Static Call Graph for image .\objects\AT32F403ARGT7_WorkBench.axf</H1><HR>
-<BR><P>#&#060CALLGRAPH&#062# ARM Linker, 6240002: Last Updated: Wed Dec 30 16:23:02 2026
+<BR><P>#&#060CALLGRAPH&#062# ARM Linker, 6240002: Last Updated: Wed Dec 30 23:23:35 2026
 <BR><P>
-<H3>Maximum Stack Usage =        160 bytes + Unknown(Cycles, Untraceable Function Pointers)</H3><H3>
+<H3>Maximum Stack Usage =         88 bytes + Unknown(Cycles, Untraceable Function Pointers)</H3><H3>
 Call chain for Maximum Stack Depth:</H3>
 main &rArr; wk_uart4_init &rArr; usart_init &rArr; crm_clocks_freq_get
 <P>
 <H3>
 Mutually Recursive functions
 </H3> <LI><a href="#[4e]">ACC_IRQHandler</a>&nbsp;&nbsp;&nbsp;&rArr;&nbsp;&nbsp;&nbsp;<a href="#[4e]">ACC_IRQHandler</a><BR>
+ <LI><a href="#[4]">BusFault_Handler</a>&nbsp;&nbsp;&nbsp;&rArr;&nbsp;&nbsp;&nbsp;<a href="#[4]">BusFault_Handler</a><BR>
+ <LI><a href="#[2]">HardFault_Handler</a>&nbsp;&nbsp;&nbsp;&rArr;&nbsp;&nbsp;&nbsp;<a href="#[2]">HardFault_Handler</a><BR>
+ <LI><a href="#[3]">MemManage_Handler</a>&nbsp;&nbsp;&nbsp;&rArr;&nbsp;&nbsp;&nbsp;<a href="#[3]">MemManage_Handler</a><BR>
+ <LI><a href="#[5]">UsageFault_Handler</a>&nbsp;&nbsp;&nbsp;&rArr;&nbsp;&nbsp;&nbsp;<a href="#[5]">UsageFault_Handler</a><BR>
 </UL>
 <P>
 <H3>
@@ -115,7 +119,7 @@ Global Symbols
 <P><STRONG><a name="[59]"></a>__main</STRONG> (Thumb, 0 bytes, Stack size unknown bytes, entry.o(.ARM.Collect$$$$00000000))
 <BR>[Address Reference Count : 1]<UL><LI> startup_at32f403a_407.o(.text)
 </UL>
-<P><STRONG><a name="[98]"></a>_main_stk</STRONG> (Thumb, 0 bytes, Stack size unknown bytes, entry2.o(.ARM.Collect$$$$00000001))
+<P><STRONG><a name="[9b]"></a>_main_stk</STRONG> (Thumb, 0 bytes, Stack size unknown bytes, entry2.o(.ARM.Collect$$$$00000001))
 
 <P><STRONG><a name="[5a]"></a>_main_scatterload</STRONG> (Thumb, 0 bytes, Stack size unknown bytes, entry5.o(.ARM.Collect$$$$00000004))
 <BR><BR>[Calls]<UL><LI><a href="#[5b]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;__scatterload
@@ -125,15 +129,15 @@ Global Symbols
 <BR><BR>[Called By]<UL><LI><a href="#[5b]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;__scatterload
 </UL>
 
-<P><STRONG><a name="[99]"></a>_main_clock</STRONG> (Thumb, 0 bytes, Stack size unknown bytes, entry7b.o(.ARM.Collect$$$$00000008))
+<P><STRONG><a name="[9c]"></a>_main_clock</STRONG> (Thumb, 0 bytes, Stack size unknown bytes, entry7b.o(.ARM.Collect$$$$00000008))
 
-<P><STRONG><a name="[9a]"></a>_main_cpp_init</STRONG> (Thumb, 0 bytes, Stack size unknown bytes, entry8b.o(.ARM.Collect$$$$0000000A))
+<P><STRONG><a name="[9d]"></a>_main_cpp_init</STRONG> (Thumb, 0 bytes, Stack size unknown bytes, entry8b.o(.ARM.Collect$$$$0000000A))
 
-<P><STRONG><a name="[9b]"></a>_main_init</STRONG> (Thumb, 0 bytes, Stack size unknown bytes, entry9a.o(.ARM.Collect$$$$0000000B))
+<P><STRONG><a name="[9e]"></a>_main_init</STRONG> (Thumb, 0 bytes, Stack size unknown bytes, entry9a.o(.ARM.Collect$$$$0000000B))
 
-<P><STRONG><a name="[9c]"></a>__rt_final_cpp</STRONG> (Thumb, 0 bytes, Stack size unknown bytes, entry10a.o(.ARM.Collect$$$$0000000D))
+<P><STRONG><a name="[9f]"></a>__rt_final_cpp</STRONG> (Thumb, 0 bytes, Stack size unknown bytes, entry10a.o(.ARM.Collect$$$$0000000D))
 
-<P><STRONG><a name="[9d]"></a>__rt_final_exit</STRONG> (Thumb, 0 bytes, Stack size unknown bytes, entry11a.o(.ARM.Collect$$$$0000000F))
+<P><STRONG><a name="[a0]"></a>__rt_final_exit</STRONG> (Thumb, 0 bytes, Stack size unknown bytes, entry11a.o(.ARM.Collect$$$$0000000F))
 
 <P><STRONG><a name="[0]"></a>Reset_Handler</STRONG> (Thumb, 8 bytes, Stack size 0 bytes, startup_at32f403a_407.o(.text))
 <BR>[Address Reference Count : 1]<UL><LI> startup_at32f403a_407.o(RESET)
@@ -379,18 +383,30 @@ Global Symbols
 <BR>[Called By]<UL><LI><a href="#[5a]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;_main_scatterload
 </UL>
 
-<P><STRONG><a name="[9e]"></a>__scatterload_rt2</STRONG> (Thumb, 0 bytes, Stack size 0 bytes, init.o(.text), UNUSED)
+<P><STRONG><a name="[a1]"></a>__scatterload_rt2</STRONG> (Thumb, 0 bytes, Stack size 0 bytes, init.o(.text), UNUSED)
 
-<P><STRONG><a name="[4]"></a>BusFault_Handler</STRONG> (Thumb, 4 bytes, Stack size 0 bytes, at32f403a_407_int.o(.text.BusFault_Handler))
+<P><STRONG><a name="[4]"></a>BusFault_Handler</STRONG> (Thumb, 2 bytes, Stack size 0 bytes, at32f403a_407_int.o(.text.BusFault_Handler))
+<BR><BR>[Calls]<UL><LI><a href="#[4]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;BusFault_Handler
+</UL>
+<BR>[Called By]<UL><LI><a href="#[4]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;BusFault_Handler
+</UL>
 <BR>[Address Reference Count : 1]<UL><LI> startup_at32f403a_407.o(RESET)
 </UL>
 <P><STRONG><a name="[7]"></a>DebugMon_Handler</STRONG> (Thumb, 2 bytes, Stack size 0 bytes, at32f403a_407_int.o(.text.DebugMon_Handler))
 <BR>[Address Reference Count : 1]<UL><LI> startup_at32f403a_407.o(RESET)
 </UL>
-<P><STRONG><a name="[2]"></a>HardFault_Handler</STRONG> (Thumb, 4 bytes, Stack size 0 bytes, at32f403a_407_int.o(.text.HardFault_Handler))
+<P><STRONG><a name="[2]"></a>HardFault_Handler</STRONG> (Thumb, 2 bytes, Stack size 0 bytes, at32f403a_407_int.o(.text.HardFault_Handler))
+<BR><BR>[Calls]<UL><LI><a href="#[2]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;HardFault_Handler
+</UL>
+<BR>[Called By]<UL><LI><a href="#[2]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;HardFault_Handler
+</UL>
 <BR>[Address Reference Count : 1]<UL><LI> startup_at32f403a_407.o(RESET)
 </UL>
-<P><STRONG><a name="[3]"></a>MemManage_Handler</STRONG> (Thumb, 4 bytes, Stack size 0 bytes, at32f403a_407_int.o(.text.MemManage_Handler))
+<P><STRONG><a name="[3]"></a>MemManage_Handler</STRONG> (Thumb, 2 bytes, Stack size 0 bytes, at32f403a_407_int.o(.text.MemManage_Handler))
+<BR><BR>[Calls]<UL><LI><a href="#[3]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;MemManage_Handler
+</UL>
+<BR>[Called By]<UL><LI><a href="#[3]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;MemManage_Handler
+</UL>
 <BR>[Address Reference Count : 1]<UL><LI> startup_at32f403a_407.o(RESET)
 </UL>
 <P><STRONG><a name="[1]"></a>NMI_Handler</STRONG> (Thumb, 2 bytes, Stack size 0 bytes, at32f403a_407_int.o(.text.NMI_Handler))
@@ -405,496 +421,436 @@ Global Symbols
 <P><STRONG><a name="[9]"></a>SysTick_Handler</STRONG> (Thumb, 2 bytes, Stack size 0 bytes, at32f403a_407_int.o(.text.SysTick_Handler))
 <BR>[Address Reference Count : 1]<UL><LI> startup_at32f403a_407.o(RESET)
 </UL>
-<P><STRONG><a name="[58]"></a>SystemInit</STRONG> (Thumb, 168 bytes, Stack size 0 bytes, system_at32f403a_407.o(.text.SystemInit))
+<P><STRONG><a name="[58]"></a>SystemInit</STRONG> (Thumb, 92 bytes, Stack size 0 bytes, system_at32f403a_407.o(.text.SystemInit))
 <BR>[Address Reference Count : 1]<UL><LI> startup_at32f403a_407.o(.text)
 </UL>
-<P><STRONG><a name="[5]"></a>UsageFault_Handler</STRONG> (Thumb, 4 bytes, Stack size 0 bytes, at32f403a_407_int.o(.text.UsageFault_Handler))
+<P><STRONG><a name="[5]"></a>UsageFault_Handler</STRONG> (Thumb, 2 bytes, Stack size 0 bytes, at32f403a_407_int.o(.text.UsageFault_Handler))
+<BR><BR>[Calls]<UL><LI><a href="#[5]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;UsageFault_Handler
+</UL>
+<BR>[Called By]<UL><LI><a href="#[5]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;UsageFault_Handler
+</UL>
 <BR>[Address Reference Count : 1]<UL><LI> startup_at32f403a_407.o(RESET)
 </UL>
-<P><STRONG><a name="[73]"></a>acc_calibration_mode_enable</STRONG> (Thumb, 78 bytes, Stack size 4 bytes, at32f403a_407_acc.o(.text.acc_calibration_mode_enable))
-<BR><BR>[Stack]<UL><LI>Max Depth = 4<LI>Call Chain = acc_calibration_mode_enable
-</UL>
-<BR>[Called By]<UL><LI><a href="#[6a]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;wk_acc_init
+<P><STRONG><a name="[6f]"></a>acc_calibration_mode_enable</STRONG> (Thumb, 32 bytes, Stack size 0 bytes, at32f403a_407_acc.o(.text.acc_calibration_mode_enable))
+<BR><BR>[Called By]<UL><LI><a href="#[65]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;wk_acc_init
 </UL>
 
-<P><STRONG><a name="[70]"></a>acc_write_c1</STRONG> (Thumb, 24 bytes, Stack size 4 bytes, at32f403a_407_acc.o(.text.acc_write_c1))
-<BR><BR>[Stack]<UL><LI>Max Depth = 4<LI>Call Chain = acc_write_c1
-</UL>
-<BR>[Called By]<UL><LI><a href="#[6a]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;wk_acc_init
+<P><STRONG><a name="[6c]"></a>acc_write_c1</STRONG> (Thumb, 12 bytes, Stack size 0 bytes, at32f403a_407_acc.o(.text.acc_write_c1))
+<BR><BR>[Called By]<UL><LI><a href="#[65]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;wk_acc_init
 </UL>
 
-<P><STRONG><a name="[71]"></a>acc_write_c2</STRONG> (Thumb, 24 bytes, Stack size 4 bytes, at32f403a_407_acc.o(.text.acc_write_c2))
-<BR><BR>[Stack]<UL><LI>Max Depth = 4<LI>Call Chain = acc_write_c2
-</UL>
-<BR>[Called By]<UL><LI><a href="#[6a]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;wk_acc_init
+<P><STRONG><a name="[6d]"></a>acc_write_c2</STRONG> (Thumb, 12 bytes, Stack size 0 bytes, at32f403a_407_acc.o(.text.acc_write_c2))
+<BR><BR>[Called By]<UL><LI><a href="#[65]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;wk_acc_init
 </UL>
 
-<P><STRONG><a name="[72]"></a>acc_write_c3</STRONG> (Thumb, 24 bytes, Stack size 4 bytes, at32f403a_407_acc.o(.text.acc_write_c3))
-<BR><BR>[Stack]<UL><LI>Max Depth = 4<LI>Call Chain = acc_write_c3
-</UL>
-<BR>[Called By]<UL><LI><a href="#[6a]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;wk_acc_init
+<P><STRONG><a name="[6e]"></a>acc_write_c3</STRONG> (Thumb, 12 bytes, Stack size 0 bytes, at32f403a_407_acc.o(.text.acc_write_c3))
+<BR><BR>[Called By]<UL><LI><a href="#[65]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;wk_acc_init
 </UL>
 
-<P><STRONG><a name="[7d]"></a>crm_ahb_div_set</STRONG> (Thumb, 38 bytes, Stack size 4 bytes, at32f403a_407_crm.o(.text.crm_ahb_div_set))
-<BR><BR>[Stack]<UL><LI>Max Depth = 4<LI>Call Chain = crm_ahb_div_set
-</UL>
-<BR>[Called By]<UL><LI><a href="#[62]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;wk_system_clock_config
+<P><STRONG><a name="[75]"></a>crc_data_reset</STRONG> (Thumb, 18 bytes, Stack size 0 bytes, at32f403a_407_crc.o(.text.crc_data_reset))
+<BR><BR>[Called By]<UL><LI><a href="#[67]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;wk_crc_init
 </UL>
 
-<P><STRONG><a name="[7f]"></a>crm_apb1_div_set</STRONG> (Thumb, 38 bytes, Stack size 4 bytes, at32f403a_407_crm.o(.text.crm_apb1_div_set))
-<BR><BR>[Stack]<UL><LI>Max Depth = 4<LI>Call Chain = crm_apb1_div_set
-</UL>
-<BR>[Called By]<UL><LI><a href="#[62]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;wk_system_clock_config
+<P><STRONG><a name="[70]"></a>crc_init_data_set</STRONG> (Thumb, 12 bytes, Stack size 0 bytes, at32f403a_407_crc.o(.text.crc_init_data_set))
+<BR><BR>[Called By]<UL><LI><a href="#[67]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;wk_crc_init
 </UL>
 
-<P><STRONG><a name="[7e]"></a>crm_apb2_div_set</STRONG> (Thumb, 38 bytes, Stack size 4 bytes, at32f403a_407_crm.o(.text.crm_apb2_div_set))
-<BR><BR>[Stack]<UL><LI>Max Depth = 4<LI>Call Chain = crm_apb2_div_set
-</UL>
-<BR>[Called By]<UL><LI><a href="#[62]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;wk_system_clock_config
+<P><STRONG><a name="[71]"></a>crc_poly_size_set</STRONG> (Thumb, 26 bytes, Stack size 0 bytes, at32f403a_407_crc.o(.text.crc_poly_size_set))
+<BR><BR>[Called By]<UL><LI><a href="#[67]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;wk_crc_init
 </UL>
 
-<P><STRONG><a name="[80]"></a>crm_auto_step_mode_enable</STRONG> (Thumb, 56 bytes, Stack size 4 bytes, at32f403a_407_crm.o(.text.crm_auto_step_mode_enable))
-<BR><BR>[Stack]<UL><LI>Max Depth = 4<LI>Call Chain = crm_auto_step_mode_enable
-</UL>
-<BR>[Called By]<UL><LI><a href="#[62]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;wk_system_clock_config
+<P><STRONG><a name="[72]"></a>crc_poly_value_set</STRONG> (Thumb, 12 bytes, Stack size 0 bytes, at32f403a_407_crc.o(.text.crc_poly_value_set))
+<BR><BR>[Called By]<UL><LI><a href="#[67]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;wk_crc_init
 </UL>
 
-<P><STRONG><a name="[7a]"></a>crm_clock_source_enable</STRONG> (Thumb, 166 bytes, Stack size 8 bytes, at32f403a_407_crm.o(.text.crm_clock_source_enable))
-<BR><BR>[Stack]<UL><LI>Max Depth = 8<LI>Call Chain = crm_clock_source_enable
-</UL>
-<BR>[Called By]<UL><LI><a href="#[62]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;wk_system_clock_config
+<P><STRONG><a name="[73]"></a>crc_reverse_input_data_set</STRONG> (Thumb, 26 bytes, Stack size 0 bytes, at32f403a_407_crc.o(.text.crc_reverse_input_data_set))
+<BR><BR>[Called By]<UL><LI><a href="#[67]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;wk_crc_init
 </UL>
 
-<P><STRONG><a name="[5d]"></a>crm_clocks_freq_get</STRONG> (Thumb, 480 bytes, Stack size 48 bytes, at32f403a_407_crm.o(.text.crm_clocks_freq_get))
-<BR><BR>[Stack]<UL><LI>Max Depth = 48<LI>Call Chain = crm_clocks_freq_get
-</UL>
-<BR>[Calls]<UL><LI><a href="#[5e]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;crm_sysclk_switch_status_get
-</UL>
-<BR>[Called By]<UL><LI><a href="#[6f]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;usart_init
-<LI><a href="#[66]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;wk_timebase_init
+<P><STRONG><a name="[74]"></a>crc_reverse_output_data_set</STRONG> (Thumb, 26 bytes, Stack size 0 bytes, at32f403a_407_crc.o(.text.crc_reverse_output_data_set))
+<BR><BR>[Called By]<UL><LI><a href="#[67]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;wk_crc_init
 </UL>
 
-<P><STRONG><a name="[7b]"></a>crm_flag_get</STRONG> (Thumb, 62 bytes, Stack size 8 bytes, at32f403a_407_crm.o(.text.crm_flag_get))
-<BR><BR>[Stack]<UL><LI>Max Depth = 8<LI>Call Chain = crm_flag_get
-</UL>
-<BR>[Called By]<UL><LI><a href="#[62]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;wk_system_clock_config
+<P><STRONG><a name="[7f]"></a>crm_ahb_div_set</STRONG> (Thumb, 26 bytes, Stack size 0 bytes, at32f403a_407_crm.o(.text.crm_ahb_div_set))
+<BR><BR>[Called By]<UL><LI><a href="#[5d]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;wk_system_clock_config
 </UL>
 
-<P><STRONG><a name="[60]"></a>crm_hick_divider_select</STRONG> (Thumb, 38 bytes, Stack size 4 bytes, at32f403a_407_crm.o(.text.crm_hick_divider_select))
-<BR><BR>[Stack]<UL><LI>Max Depth = 4<LI>Call Chain = crm_hick_divider_select
-</UL>
-<BR>[Called By]<UL><LI><a href="#[5f]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;crm_hick_sclk_frequency_select
+<P><STRONG><a name="[81]"></a>crm_apb1_div_set</STRONG> (Thumb, 26 bytes, Stack size 0 bytes, at32f403a_407_crm.o(.text.crm_apb1_div_set))
+<BR><BR>[Called By]<UL><LI><a href="#[5d]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;wk_system_clock_config
 </UL>
 
-<P><STRONG><a name="[5f]"></a>crm_hick_sclk_frequency_select</STRONG> (Thumb, 46 bytes, Stack size 16 bytes, at32f403a_407_crm.o(.text.crm_hick_sclk_frequency_select))
-<BR><BR>[Stack]<UL><LI>Max Depth = 20<LI>Call Chain = crm_hick_sclk_frequency_select &rArr; crm_hick_divider_select
-</UL>
-<BR>[Calls]<UL><LI><a href="#[60]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;crm_hick_divider_select
-</UL>
-<BR>[Called By]<UL><LI><a href="#[61]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;crm_usb_clock_source_select
+<P><STRONG><a name="[80]"></a>crm_apb2_div_set</STRONG> (Thumb, 26 bytes, Stack size 0 bytes, at32f403a_407_crm.o(.text.crm_apb2_div_set))
+<BR><BR>[Called By]<UL><LI><a href="#[5d]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;wk_system_clock_config
 </UL>
 
-<P><STRONG><a name="[78]"></a>crm_periph_clock_enable</STRONG> (Thumb, 82 bytes, Stack size 8 bytes, at32f403a_407_crm.o(.text.crm_periph_clock_enable))
-<BR><BR>[Stack]<UL><LI>Max Depth = 8<LI>Call Chain = crm_periph_clock_enable
-</UL>
-<BR>[Called By]<UL><LI><a href="#[63]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;wk_periph_clock_config
+<P><STRONG><a name="[82]"></a>crm_auto_step_mode_enable</STRONG> (Thumb, 24 bytes, Stack size 0 bytes, at32f403a_407_crm.o(.text.crm_auto_step_mode_enable))
+<BR><BR>[Called By]<UL><LI><a href="#[5d]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;wk_system_clock_config
 </UL>
 
-<P><STRONG><a name="[7c]"></a>crm_pll_config</STRONG> (Thumb, 188 bytes, Stack size 4 bytes, at32f403a_407_crm.o(.text.crm_pll_config))
-<BR><BR>[Stack]<UL><LI>Max Depth = 4<LI>Call Chain = crm_pll_config
-</UL>
-<BR>[Called By]<UL><LI><a href="#[62]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;wk_system_clock_config
+<P><STRONG><a name="[7c]"></a>crm_clock_source_enable</STRONG> (Thumb, 122 bytes, Stack size 0 bytes, at32f403a_407_crm.o(.text.crm_clock_source_enable))
+<BR><BR>[Called By]<UL><LI><a href="#[5d]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;wk_system_clock_config
 </UL>
 
-<P><STRONG><a name="[79]"></a>crm_reset</STRONG> (Thumb, 138 bytes, Stack size 0 bytes, at32f403a_407_crm.o(.text.crm_reset))
-<BR><BR>[Called By]<UL><LI><a href="#[62]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;wk_system_clock_config
+<P><STRONG><a name="[6b]"></a>crm_clocks_freq_get</STRONG> (Thumb, 228 bytes, Stack size 16 bytes, at32f403a_407_crm.o(.text.crm_clocks_freq_get))
+<BR><BR>[Stack]<UL><LI>Max Depth = 16<LI>Call Chain = crm_clocks_freq_get
+</UL>
+<BR>[Called By]<UL><LI><a href="#[6a]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;usart_init
+<LI><a href="#[61]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;wk_timebase_init
 </UL>
 
-<P><STRONG><a name="[81]"></a>crm_sysclk_switch</STRONG> (Thumb, 70 bytes, Stack size 4 bytes, at32f403a_407_crm.o(.text.crm_sysclk_switch))
-<BR><BR>[Stack]<UL><LI>Max Depth = 4<LI>Call Chain = crm_sysclk_switch
-</UL>
-<BR>[Called By]<UL><LI><a href="#[62]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;wk_system_clock_config
+<P><STRONG><a name="[7b]"></a>crm_flag_get</STRONG> (Thumb, 26 bytes, Stack size 0 bytes, at32f403a_407_crm.o(.text.crm_flag_get))
+<BR><BR>[Called By]<UL><LI><a href="#[5d]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;wk_system_clock_config
 </UL>
 
-<P><STRONG><a name="[5e]"></a>crm_sysclk_switch_status_get</STRONG> (Thumb, 16 bytes, Stack size 0 bytes, at32f403a_407_crm.o(.text.crm_sysclk_switch_status_get))
-<BR><BR>[Called By]<UL><LI><a href="#[5d]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;crm_clocks_freq_get
-<LI><a href="#[6e]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;system_core_clock_update
-<LI><a href="#[62]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;wk_system_clock_config
+<P><STRONG><a name="[7d]"></a>crm_hext_stable_wait</STRONG> (Thumb, 36 bytes, Stack size 0 bytes, at32f403a_407_crm.o(.text.crm_hext_stable_wait))
+<BR><BR>[Called By]<UL><LI><a href="#[5d]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;wk_system_clock_config
 </UL>
 
-<P><STRONG><a name="[61]"></a>crm_usb_clock_source_select</STRONG> (Thumb, 58 bytes, Stack size 16 bytes, at32f403a_407_crm.o(.text.crm_usb_clock_source_select))
-<BR><BR>[Stack]<UL><LI>Max Depth = 36<LI>Call Chain = crm_usb_clock_source_select &rArr; crm_hick_sclk_frequency_select &rArr; crm_hick_divider_select
-</UL>
-<BR>[Calls]<UL><LI><a href="#[5f]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;crm_hick_sclk_frequency_select
-</UL>
-<BR>[Called By]<UL><LI><a href="#[6b]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;wk_usbfs_init
+<P><STRONG><a name="[78]"></a>crm_periph_clock_enable</STRONG> (Thumb, 40 bytes, Stack size 0 bytes, at32f403a_407_crm.o(.text.crm_periph_clock_enable))
+<BR><BR>[Called By]<UL><LI><a href="#[5e]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;wk_periph_clock_config
+<LI><a href="#[5d]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;wk_system_clock_config
 </UL>
 
-<P><STRONG><a name="[97]"></a>crm_usb_interrupt_remapping_set</STRONG> (Thumb, 30 bytes, Stack size 4 bytes, at32f403a_407_crm.o(.text.crm_usb_interrupt_remapping_set))
-<BR><BR>[Stack]<UL><LI>Max Depth = 4<LI>Call Chain = crm_usb_interrupt_remapping_set
+<P><STRONG><a name="[7e]"></a>crm_pll_config</STRONG> (Thumb, 110 bytes, Stack size 8 bytes, at32f403a_407_crm.o(.text.crm_pll_config))
+<BR><BR>[Stack]<UL><LI>Max Depth = 8<LI>Call Chain = crm_pll_config
 </UL>
-<BR>[Called By]<UL><LI><a href="#[6b]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;wk_usbfs_init
-</UL>
-
-<P><STRONG><a name="[85]"></a>gpio_default_para_init</STRONG> (Thumb, 38 bytes, Stack size 4 bytes, at32f403a_407_gpio.o(.text.gpio_default_para_init))
-<BR><BR>[Stack]<UL><LI>Max Depth = 4<LI>Call Chain = gpio_default_para_init
-</UL>
-<BR>[Called By]<UL><LI><a href="#[69]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;wk_tmr8_init
-<LI><a href="#[68]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;wk_tmr1_init
-<LI><a href="#[67]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;wk_uart4_init
+<BR>[Called By]<UL><LI><a href="#[5d]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;wk_system_clock_config
 </UL>
 
-<P><STRONG><a name="[86]"></a>gpio_init</STRONG> (Thumb, 320 bytes, Stack size 16 bytes, at32f403a_407_gpio.o(.text.gpio_init))
+<P><STRONG><a name="[79]"></a>crm_reset</STRONG> (Thumb, 68 bytes, Stack size 0 bytes, at32f403a_407_crm.o(.text.crm_reset))
+<BR><BR>[Called By]<UL><LI><a href="#[5d]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;wk_system_clock_config
+</UL>
+
+<P><STRONG><a name="[83]"></a>crm_sysclk_switch</STRONG> (Thumb, 58 bytes, Stack size 0 bytes, at32f403a_407_crm.o(.text.crm_sysclk_switch))
+<BR><BR>[Called By]<UL><LI><a href="#[5d]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;wk_system_clock_config
+</UL>
+
+<P><STRONG><a name="[69]"></a>crm_sysclk_switch_status_get</STRONG> (Thumb, 16 bytes, Stack size 0 bytes, at32f403a_407_crm.o(.text.crm_sysclk_switch_status_get))
+<BR><BR>[Called By]<UL><LI><a href="#[68]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;system_core_clock_update
+<LI><a href="#[5d]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;wk_system_clock_config
+</UL>
+
+<P><STRONG><a name="[9a]"></a>crm_usb_clock_source_select</STRONG> (Thumb, 50 bytes, Stack size 0 bytes, at32f403a_407_crm.o(.text.crm_usb_clock_source_select))
+<BR><BR>[Called By]<UL><LI><a href="#[66]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;wk_usbfs_init
+</UL>
+
+<P><STRONG><a name="[99]"></a>crm_usb_interrupt_remapping_set</STRONG> (Thumb, 18 bytes, Stack size 0 bytes, at32f403a_407_crm.o(.text.crm_usb_interrupt_remapping_set))
+<BR><BR>[Called By]<UL><LI><a href="#[66]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;wk_usbfs_init
+</UL>
+
+<P><STRONG><a name="[87]"></a>gpio_default_para_init</STRONG> (Thumb, 18 bytes, Stack size 0 bytes, at32f403a_407_gpio.o(.text.gpio_default_para_init))
+<BR><BR>[Called By]<UL><LI><a href="#[64]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;wk_tmr8_init
+<LI><a href="#[63]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;wk_tmr1_init
+<LI><a href="#[62]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;wk_uart4_init
+</UL>
+
+<P><STRONG><a name="[88]"></a>gpio_init</STRONG> (Thumb, 190 bytes, Stack size 16 bytes, at32f403a_407_gpio.o(.text.gpio_init))
 <BR><BR>[Stack]<UL><LI>Max Depth = 16<LI>Call Chain = gpio_init
 </UL>
-<BR>[Called By]<UL><LI><a href="#[69]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;wk_tmr8_init
-<LI><a href="#[68]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;wk_tmr1_init
-<LI><a href="#[67]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;wk_uart4_init
+<BR>[Called By]<UL><LI><a href="#[64]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;wk_tmr8_init
+<LI><a href="#[63]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;wk_tmr1_init
+<LI><a href="#[62]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;wk_uart4_init
 </UL>
 
-<P><STRONG><a name="[74]"></a>gpio_pin_remap_config</STRONG> (Thumb, 150 bytes, Stack size 20 bytes, at32f403a_407_gpio.o(.text.gpio_pin_remap_config))
-<BR><BR>[Stack]<UL><LI>Max Depth = 20<LI>Call Chain = gpio_pin_remap_config
+<P><STRONG><a name="[76]"></a>gpio_pin_remap_config</STRONG> (Thumb, 64 bytes, Stack size 16 bytes, at32f403a_407_gpio.o(.text.gpio_pin_remap_config))
+<BR><BR>[Stack]<UL><LI>Max Depth = 16<LI>Call Chain = gpio_pin_remap_config
 </UL>
-<BR>[Called By]<UL><LI><a href="#[64]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;wk_debug_config
+<BR>[Called By]<UL><LI><a href="#[5f]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;wk_debug_config
 </UL>
 
-<P><STRONG><a name="[57]"></a>main</STRONG> (Thumb, 52 bytes, Stack size 16 bytes, main.o(.text.main))
-<BR><BR>[Stack]<UL><LI>Max Depth = 160<LI>Call Chain = main &rArr; wk_uart4_init &rArr; usart_init &rArr; crm_clocks_freq_get
+<P><STRONG><a name="[57]"></a>main</STRONG> (Thumb, 46 bytes, Stack size 0 bytes, main.o(.text.main))
+<BR><BR>[Stack]<UL><LI>Max Depth = 88<LI>Call Chain = main &rArr; wk_uart4_init &rArr; usart_init &rArr; crm_clocks_freq_get
 </UL>
-<BR>[Calls]<UL><LI><a href="#[6b]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;wk_usbfs_init
-<LI><a href="#[6a]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;wk_acc_init
-<LI><a href="#[69]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;wk_tmr8_init
-<LI><a href="#[68]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;wk_tmr1_init
-<LI><a href="#[67]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;wk_uart4_init
-<LI><a href="#[66]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;wk_timebase_init
-<LI><a href="#[65]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;wk_nvic_config
-<LI><a href="#[64]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;wk_debug_config
-<LI><a href="#[63]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;wk_periph_clock_config
-<LI><a href="#[62]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;wk_system_clock_config
+<BR>[Calls]<UL><LI><a href="#[67]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;wk_crc_init
+<LI><a href="#[66]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;wk_usbfs_init
+<LI><a href="#[65]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;wk_acc_init
+<LI><a href="#[64]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;wk_tmr8_init
+<LI><a href="#[63]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;wk_tmr1_init
+<LI><a href="#[62]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;wk_uart4_init
+<LI><a href="#[61]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;wk_timebase_init
+<LI><a href="#[60]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;wk_nvic_config
+<LI><a href="#[5f]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;wk_debug_config
+<LI><a href="#[5e]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;wk_periph_clock_config
+<LI><a href="#[5d]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;wk_system_clock_config
 </UL>
 <BR>[Address Reference Count : 1]<UL><LI> entry9a.o(.ARM.Collect$$$$0000000B)
 </UL>
-<P><STRONG><a name="[6c]"></a>nvic_priority_group_config</STRONG> (Thumb, 20 bytes, Stack size 16 bytes, at32f403a_407_misc.o(.text.nvic_priority_group_config))
-<BR><BR>[Stack]<UL><LI>Max Depth = 28<LI>Call Chain = nvic_priority_group_config &rArr; __NVIC_SetPriorityGrouping
-</UL>
-<BR>[Calls]<UL><LI><a href="#[6d]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;__NVIC_SetPriorityGrouping
-</UL>
-<BR>[Called By]<UL><LI><a href="#[65]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;wk_nvic_config
+<P><STRONG><a name="[77]"></a>nvic_priority_group_config</STRONG> (Thumb, 32 bytes, Stack size 0 bytes, at32f403a_407_misc.o(.text.nvic_priority_group_config))
+<BR><BR>[Called By]<UL><LI><a href="#[60]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;wk_nvic_config
 </UL>
 
-<P><STRONG><a name="[6e]"></a>system_core_clock_update</STRONG> (Thumb, 414 bytes, Stack size 40 bytes, system_at32f403a_407.o(.text.system_core_clock_update))
-<BR><BR>[Stack]<UL><LI>Max Depth = 40<LI>Call Chain = system_core_clock_update
-</UL>
-<BR>[Calls]<UL><LI><a href="#[5e]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;crm_sysclk_switch_status_get
-</UL>
-<BR>[Called By]<UL><LI><a href="#[62]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;wk_system_clock_config
+<P><STRONG><a name="[7a]"></a>pwc_battery_powered_domain_access</STRONG> (Thumb, 26 bytes, Stack size 0 bytes, at32f403a_407_pwc.o(.text.pwc_battery_powered_domain_access))
+<BR><BR>[Called By]<UL><LI><a href="#[5d]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;wk_system_clock_config
 </UL>
 
-<P><STRONG><a name="[82]"></a>tmr_base_init</STRONG> (Thumb, 34 bytes, Stack size 12 bytes, at32f403a_407_tmr.o(.text.tmr_base_init))
-<BR><BR>[Stack]<UL><LI>Max Depth = 12<LI>Call Chain = tmr_base_init
+<P><STRONG><a name="[68]"></a>system_core_clock_update</STRONG> (Thumb, 168 bytes, Stack size 16 bytes, system_at32f403a_407.o(.text.system_core_clock_update))
+<BR><BR>[Stack]<UL><LI>Max Depth = 16<LI>Call Chain = system_core_clock_update
 </UL>
-<BR>[Called By]<UL><LI><a href="#[69]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;wk_tmr8_init
-<LI><a href="#[68]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;wk_tmr1_init
-<LI><a href="#[66]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;wk_timebase_init
+<BR>[Calls]<UL><LI><a href="#[69]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;crm_sysclk_switch_status_get
 </UL>
-
-<P><STRONG><a name="[90]"></a>tmr_brkdt_config</STRONG> (Thumb, 158 bytes, Stack size 8 bytes, at32f403a_407_tmr.o(.text.tmr_brkdt_config))
-<BR><BR>[Stack]<UL><LI>Max Depth = 8<LI>Call Chain = tmr_brkdt_config
-</UL>
-<BR>[Called By]<UL><LI><a href="#[69]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;wk_tmr8_init
-<LI><a href="#[68]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;wk_tmr1_init
+<BR>[Called By]<UL><LI><a href="#[5d]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;wk_system_clock_config
 </UL>
 
-<P><STRONG><a name="[8d]"></a>tmr_channel_value_set</STRONG> (Thumb, 82 bytes, Stack size 20 bytes, at32f403a_407_tmr.o(.text.tmr_channel_value_set))
-<BR><BR>[Stack]<UL><LI>Max Depth = 20<LI>Call Chain = tmr_channel_value_set
-</UL>
-<BR>[Called By]<UL><LI><a href="#[69]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;wk_tmr8_init
-<LI><a href="#[68]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;wk_tmr1_init
-</UL>
-
-<P><STRONG><a name="[87]"></a>tmr_clock_source_div_set</STRONG> (Thumb, 34 bytes, Stack size 8 bytes, at32f403a_407_tmr.o(.text.tmr_clock_source_div_set))
-<BR><BR>[Stack]<UL><LI>Max Depth = 8<LI>Call Chain = tmr_clock_source_div_set
-</UL>
-<BR>[Called By]<UL><LI><a href="#[69]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;wk_tmr8_init
-<LI><a href="#[68]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;wk_tmr1_init
+<P><STRONG><a name="[84]"></a>tmr_base_init</STRONG> (Thumb, 14 bytes, Stack size 0 bytes, at32f403a_407_tmr.o(.text.tmr_base_init))
+<BR><BR>[Called By]<UL><LI><a href="#[64]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;wk_tmr8_init
+<LI><a href="#[63]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;wk_tmr1_init
+<LI><a href="#[61]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;wk_timebase_init
 </UL>
 
-<P><STRONG><a name="[83]"></a>tmr_cnt_dir_set</STRONG> (Thumb, 34 bytes, Stack size 8 bytes, at32f403a_407_tmr.o(.text.tmr_cnt_dir_set))
-<BR><BR>[Stack]<UL><LI>Max Depth = 8<LI>Call Chain = tmr_cnt_dir_set
-</UL>
-<BR>[Called By]<UL><LI><a href="#[69]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;wk_tmr8_init
-<LI><a href="#[68]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;wk_tmr1_init
-<LI><a href="#[66]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;wk_timebase_init
+<P><STRONG><a name="[92]"></a>tmr_brkdt_config</STRONG> (Thumb, 122 bytes, Stack size 0 bytes, at32f403a_407_tmr.o(.text.tmr_brkdt_config))
+<BR><BR>[Called By]<UL><LI><a href="#[64]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;wk_tmr8_init
+<LI><a href="#[63]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;wk_tmr1_init
 </UL>
 
-<P><STRONG><a name="[84]"></a>tmr_counter_enable</STRONG> (Thumb, 26 bytes, Stack size 8 bytes, at32f403a_407_tmr.o(.text.tmr_counter_enable))
-<BR><BR>[Stack]<UL><LI>Max Depth = 8<LI>Call Chain = tmr_counter_enable
-</UL>
-<BR>[Called By]<UL><LI><a href="#[69]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;wk_tmr8_init
-<LI><a href="#[68]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;wk_tmr1_init
-<LI><a href="#[66]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;wk_timebase_init
+<P><STRONG><a name="[8f]"></a>tmr_channel_value_set</STRONG> (Thumb, 34 bytes, Stack size 0 bytes, at32f403a_407_tmr.o(.text.tmr_channel_value_set))
+<BR><BR>[Called By]<UL><LI><a href="#[64]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;wk_tmr8_init
+<LI><a href="#[63]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;wk_tmr1_init
 </UL>
 
-<P><STRONG><a name="[8e]"></a>tmr_output_channel_buffer_enable</STRONG> (Thumb, 148 bytes, Stack size 12 bytes, at32f403a_407_tmr.o(.text.tmr_output_channel_buffer_enable))
-<BR><BR>[Stack]<UL><LI>Max Depth = 12<LI>Call Chain = tmr_output_channel_buffer_enable
-</UL>
-<BR>[Called By]<UL><LI><a href="#[69]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;wk_tmr8_init
-<LI><a href="#[68]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;wk_tmr1_init
+<P><STRONG><a name="[89]"></a>tmr_clock_source_div_set</STRONG> (Thumb, 18 bytes, Stack size 0 bytes, at32f403a_407_tmr.o(.text.tmr_clock_source_div_set))
+<BR><BR>[Called By]<UL><LI><a href="#[64]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;wk_tmr8_init
+<LI><a href="#[63]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;wk_tmr1_init
 </UL>
 
-<P><STRONG><a name="[8c]"></a>tmr_output_channel_config</STRONG> (Thumb, 534 bytes, Stack size 28 bytes, at32f403a_407_tmr.o(.text.tmr_output_channel_config))
-<BR><BR>[Stack]<UL><LI>Max Depth = 28<LI>Call Chain = tmr_output_channel_config
-</UL>
-<BR>[Called By]<UL><LI><a href="#[69]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;wk_tmr8_init
-<LI><a href="#[68]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;wk_tmr1_init
-</UL>
-
-<P><STRONG><a name="[8f]"></a>tmr_output_channel_immediately_set</STRONG> (Thumb, 148 bytes, Stack size 12 bytes, at32f403a_407_tmr.o(.text.tmr_output_channel_immediately_set))
-<BR><BR>[Stack]<UL><LI>Max Depth = 12<LI>Call Chain = tmr_output_channel_immediately_set
-</UL>
-<BR>[Called By]<UL><LI><a href="#[68]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;wk_tmr1_init
+<P><STRONG><a name="[85]"></a>tmr_cnt_dir_set</STRONG> (Thumb, 18 bytes, Stack size 0 bytes, at32f403a_407_tmr.o(.text.tmr_cnt_dir_set))
+<BR><BR>[Called By]<UL><LI><a href="#[64]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;wk_tmr8_init
+<LI><a href="#[63]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;wk_tmr1_init
+<LI><a href="#[61]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;wk_timebase_init
 </UL>
 
-<P><STRONG><a name="[91]"></a>tmr_output_enable</STRONG> (Thumb, 34 bytes, Stack size 8 bytes, at32f403a_407_tmr.o(.text.tmr_output_enable))
-<BR><BR>[Stack]<UL><LI>Max Depth = 8<LI>Call Chain = tmr_output_enable
-</UL>
-<BR>[Called By]<UL><LI><a href="#[69]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;wk_tmr8_init
-<LI><a href="#[68]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;wk_tmr1_init
-</UL>
-
-<P><STRONG><a name="[89]"></a>tmr_period_buffer_enable</STRONG> (Thumb, 34 bytes, Stack size 8 bytes, at32f403a_407_tmr.o(.text.tmr_period_buffer_enable))
-<BR><BR>[Stack]<UL><LI>Max Depth = 8<LI>Call Chain = tmr_period_buffer_enable
-</UL>
-<BR>[Called By]<UL><LI><a href="#[69]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;wk_tmr8_init
-<LI><a href="#[68]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;wk_tmr1_init
+<P><STRONG><a name="[86]"></a>tmr_counter_enable</STRONG> (Thumb, 10 bytes, Stack size 0 bytes, at32f403a_407_tmr.o(.text.tmr_counter_enable))
+<BR><BR>[Called By]<UL><LI><a href="#[64]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;wk_tmr8_init
+<LI><a href="#[63]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;wk_tmr1_init
+<LI><a href="#[61]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;wk_timebase_init
 </UL>
 
-<P><STRONG><a name="[8b]"></a>tmr_primary_mode_select</STRONG> (Thumb, 34 bytes, Stack size 8 bytes, at32f403a_407_tmr.o(.text.tmr_primary_mode_select))
-<BR><BR>[Stack]<UL><LI>Max Depth = 8<LI>Call Chain = tmr_primary_mode_select
-</UL>
-<BR>[Called By]<UL><LI><a href="#[69]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;wk_tmr8_init
-<LI><a href="#[68]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;wk_tmr1_init
+<P><STRONG><a name="[90]"></a>tmr_output_channel_buffer_enable</STRONG> (Thumb, 88 bytes, Stack size 0 bytes, at32f403a_407_tmr.o(.text.tmr_output_channel_buffer_enable))
+<BR><BR>[Called By]<UL><LI><a href="#[64]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;wk_tmr8_init
+<LI><a href="#[63]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;wk_tmr1_init
 </UL>
 
-<P><STRONG><a name="[88]"></a>tmr_repetition_counter_set</STRONG> (Thumb, 28 bytes, Stack size 8 bytes, at32f403a_407_tmr.o(.text.tmr_repetition_counter_set))
-<BR><BR>[Stack]<UL><LI>Max Depth = 8<LI>Call Chain = tmr_repetition_counter_set
+<P><STRONG><a name="[8e]"></a>tmr_output_channel_config</STRONG> (Thumb, 264 bytes, Stack size 16 bytes, at32f403a_407_tmr.o(.text.tmr_output_channel_config))
+<BR><BR>[Stack]<UL><LI>Max Depth = 16<LI>Call Chain = tmr_output_channel_config
 </UL>
-<BR>[Called By]<UL><LI><a href="#[69]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;wk_tmr8_init
-<LI><a href="#[68]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;wk_tmr1_init
-</UL>
-
-<P><STRONG><a name="[8a]"></a>tmr_sub_sync_mode_set</STRONG> (Thumb, 34 bytes, Stack size 8 bytes, at32f403a_407_tmr.o(.text.tmr_sub_sync_mode_set))
-<BR><BR>[Stack]<UL><LI>Max Depth = 8<LI>Call Chain = tmr_sub_sync_mode_set
-</UL>
-<BR>[Called By]<UL><LI><a href="#[69]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;wk_tmr8_init
-<LI><a href="#[68]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;wk_tmr1_init
+<BR>[Called By]<UL><LI><a href="#[64]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;wk_tmr8_init
+<LI><a href="#[63]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;wk_tmr1_init
 </UL>
 
-<P><STRONG><a name="[96]"></a>usart_enable</STRONG> (Thumb, 34 bytes, Stack size 8 bytes, at32f403a_407_usart.o(.text.usart_enable))
-<BR><BR>[Stack]<UL><LI>Max Depth = 8<LI>Call Chain = usart_enable
-</UL>
-<BR>[Called By]<UL><LI><a href="#[67]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;wk_uart4_init
+<P><STRONG><a name="[91]"></a>tmr_output_channel_immediately_set</STRONG> (Thumb, 88 bytes, Stack size 0 bytes, at32f403a_407_tmr.o(.text.tmr_output_channel_immediately_set))
+<BR><BR>[Called By]<UL><LI><a href="#[63]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;wk_tmr1_init
 </UL>
 
-<P><STRONG><a name="[95]"></a>usart_hardware_flow_control_set</STRONG> (Thumb, 144 bytes, Stack size 8 bytes, at32f403a_407_usart.o(.text.usart_hardware_flow_control_set))
-<BR><BR>[Stack]<UL><LI>Max Depth = 8<LI>Call Chain = usart_hardware_flow_control_set
-</UL>
-<BR>[Called By]<UL><LI><a href="#[67]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;wk_uart4_init
-</UL>
-
-<P><STRONG><a name="[6f]"></a>usart_init</STRONG> (Thumb, 254 bytes, Stack size 48 bytes, at32f403a_407_usart.o(.text.usart_init))
-<BR><BR>[Stack]<UL><LI>Max Depth = 96<LI>Call Chain = usart_init &rArr; crm_clocks_freq_get
-</UL>
-<BR>[Calls]<UL><LI><a href="#[5d]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;crm_clocks_freq_get
-</UL>
-<BR>[Called By]<UL><LI><a href="#[67]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;wk_uart4_init
+<P><STRONG><a name="[93]"></a>tmr_output_enable</STRONG> (Thumb, 18 bytes, Stack size 0 bytes, at32f403a_407_tmr.o(.text.tmr_output_enable))
+<BR><BR>[Called By]<UL><LI><a href="#[64]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;wk_tmr8_init
+<LI><a href="#[63]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;wk_tmr1_init
 </UL>
 
-<P><STRONG><a name="[94]"></a>usart_parity_selection_config</STRONG> (Thumb, 110 bytes, Stack size 8 bytes, at32f403a_407_usart.o(.text.usart_parity_selection_config))
-<BR><BR>[Stack]<UL><LI>Max Depth = 8<LI>Call Chain = usart_parity_selection_config
-</UL>
-<BR>[Called By]<UL><LI><a href="#[67]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;wk_uart4_init
-</UL>
-
-<P><STRONG><a name="[93]"></a>usart_receiver_enable</STRONG> (Thumb, 34 bytes, Stack size 8 bytes, at32f403a_407_usart.o(.text.usart_receiver_enable))
-<BR><BR>[Stack]<UL><LI>Max Depth = 8<LI>Call Chain = usart_receiver_enable
-</UL>
-<BR>[Called By]<UL><LI><a href="#[67]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;wk_uart4_init
+<P><STRONG><a name="[8b]"></a>tmr_period_buffer_enable</STRONG> (Thumb, 18 bytes, Stack size 0 bytes, at32f403a_407_tmr.o(.text.tmr_period_buffer_enable))
+<BR><BR>[Called By]<UL><LI><a href="#[64]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;wk_tmr8_init
+<LI><a href="#[63]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;wk_tmr1_init
 </UL>
 
-<P><STRONG><a name="[92]"></a>usart_transmitter_enable</STRONG> (Thumb, 34 bytes, Stack size 8 bytes, at32f403a_407_usart.o(.text.usart_transmitter_enable))
-<BR><BR>[Stack]<UL><LI>Max Depth = 8<LI>Call Chain = usart_transmitter_enable
-</UL>
-<BR>[Called By]<UL><LI><a href="#[67]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;wk_uart4_init
+<P><STRONG><a name="[8d]"></a>tmr_primary_mode_select</STRONG> (Thumb, 18 bytes, Stack size 0 bytes, at32f403a_407_tmr.o(.text.tmr_primary_mode_select))
+<BR><BR>[Called By]<UL><LI><a href="#[64]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;wk_tmr8_init
+<LI><a href="#[63]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;wk_tmr1_init
 </UL>
 
-<P><STRONG><a name="[6a]"></a>wk_acc_init</STRONG> (Thumb, 36 bytes, Stack size 8 bytes, wk_acc.o(.text.wk_acc_init))
-<BR><BR>[Stack]<UL><LI>Max Depth = 12<LI>Call Chain = wk_acc_init &rArr; acc_calibration_mode_enable
+<P><STRONG><a name="[8a]"></a>tmr_repetition_counter_set</STRONG> (Thumb, 12 bytes, Stack size 0 bytes, at32f403a_407_tmr.o(.text.tmr_repetition_counter_set))
+<BR><BR>[Called By]<UL><LI><a href="#[64]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;wk_tmr8_init
+<LI><a href="#[63]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;wk_tmr1_init
 </UL>
-<BR>[Calls]<UL><LI><a href="#[73]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;acc_calibration_mode_enable
-<LI><a href="#[72]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;acc_write_c3
-<LI><a href="#[71]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;acc_write_c2
-<LI><a href="#[70]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;acc_write_c1
+
+<P><STRONG><a name="[8c]"></a>tmr_sub_sync_mode_set</STRONG> (Thumb, 18 bytes, Stack size 0 bytes, at32f403a_407_tmr.o(.text.tmr_sub_sync_mode_set))
+<BR><BR>[Called By]<UL><LI><a href="#[64]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;wk_tmr8_init
+<LI><a href="#[63]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;wk_tmr1_init
+</UL>
+
+<P><STRONG><a name="[98]"></a>usart_enable</STRONG> (Thumb, 18 bytes, Stack size 0 bytes, at32f403a_407_usart.o(.text.usart_enable))
+<BR><BR>[Called By]<UL><LI><a href="#[62]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;wk_uart4_init
+</UL>
+
+<P><STRONG><a name="[97]"></a>usart_hardware_flow_control_set</STRONG> (Thumb, 66 bytes, Stack size 0 bytes, at32f403a_407_usart.o(.text.usart_hardware_flow_control_set))
+<BR><BR>[Called By]<UL><LI><a href="#[62]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;wk_uart4_init
+</UL>
+
+<P><STRONG><a name="[6a]"></a>usart_init</STRONG> (Thumb, 176 bytes, Stack size 48 bytes, at32f403a_407_usart.o(.text.usart_init))
+<BR><BR>[Stack]<UL><LI>Max Depth = 64<LI>Call Chain = usart_init &rArr; crm_clocks_freq_get
+</UL>
+<BR>[Calls]<UL><LI><a href="#[6b]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;crm_clocks_freq_get
+</UL>
+<BR>[Called By]<UL><LI><a href="#[62]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;wk_uart4_init
+</UL>
+
+<P><STRONG><a name="[96]"></a>usart_parity_selection_config</STRONG> (Thumb, 58 bytes, Stack size 0 bytes, at32f403a_407_usart.o(.text.usart_parity_selection_config))
+<BR><BR>[Called By]<UL><LI><a href="#[62]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;wk_uart4_init
+</UL>
+
+<P><STRONG><a name="[95]"></a>usart_receiver_enable</STRONG> (Thumb, 18 bytes, Stack size 0 bytes, at32f403a_407_usart.o(.text.usart_receiver_enable))
+<BR><BR>[Called By]<UL><LI><a href="#[62]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;wk_uart4_init
+</UL>
+
+<P><STRONG><a name="[94]"></a>usart_transmitter_enable</STRONG> (Thumb, 18 bytes, Stack size 0 bytes, at32f403a_407_usart.o(.text.usart_transmitter_enable))
+<BR><BR>[Called By]<UL><LI><a href="#[62]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;wk_uart4_init
+</UL>
+
+<P><STRONG><a name="[65]"></a>wk_acc_init</STRONG> (Thumb, 38 bytes, Stack size 8 bytes, wk_acc.o(.text.wk_acc_init))
+<BR><BR>[Stack]<UL><LI>Max Depth = 8<LI>Call Chain = wk_acc_init
+</UL>
+<BR>[Calls]<UL><LI><a href="#[6f]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;acc_calibration_mode_enable
+<LI><a href="#[6e]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;acc_write_c3
+<LI><a href="#[6d]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;acc_write_c2
+<LI><a href="#[6c]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;acc_write_c1
 </UL>
 <BR>[Called By]<UL><LI><a href="#[57]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;main
 </UL>
 
-<P><STRONG><a name="[64]"></a>wk_debug_config</STRONG> (Thumb, 18 bytes, Stack size 8 bytes, wk_debug.o(.text.wk_debug_config))
-<BR><BR>[Stack]<UL><LI>Max Depth = 28<LI>Call Chain = wk_debug_config &rArr; gpio_pin_remap_config
+<P><STRONG><a name="[67]"></a>wk_crc_init</STRONG> (Thumb, 48 bytes, Stack size 8 bytes, wk_crc.o(.text.wk_crc_init))
+<BR><BR>[Stack]<UL><LI>Max Depth = 8<LI>Call Chain = wk_crc_init
 </UL>
-<BR>[Calls]<UL><LI><a href="#[74]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;gpio_pin_remap_config
-</UL>
-<BR>[Called By]<UL><LI><a href="#[57]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;main
-</UL>
-
-<P><STRONG><a name="[65]"></a>wk_nvic_config</STRONG> (Thumb, 170 bytes, Stack size 16 bytes, at32f403a_407_wk_config.o(.text.wk_nvic_config))
-<BR><BR>[Stack]<UL><LI>Max Depth = 48<LI>Call Chain = wk_nvic_config &rArr; NVIC_EncodePriority
-</UL>
-<BR>[Calls]<UL><LI><a href="#[6c]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;nvic_priority_group_config
-<LI><a href="#[77]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;__NVIC_SetPriority
-<LI><a href="#[76]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;NVIC_EncodePriority
-<LI><a href="#[75]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;__NVIC_GetPriorityGrouping
+<BR>[Calls]<UL><LI><a href="#[75]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;crc_data_reset
+<LI><a href="#[74]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;crc_reverse_output_data_set
+<LI><a href="#[73]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;crc_reverse_input_data_set
+<LI><a href="#[72]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;crc_poly_value_set
+<LI><a href="#[71]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;crc_poly_size_set
+<LI><a href="#[70]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;crc_init_data_set
 </UL>
 <BR>[Called By]<UL><LI><a href="#[57]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;main
 </UL>
 
-<P><STRONG><a name="[63]"></a>wk_periph_clock_config</STRONG> (Thumb, 116 bytes, Stack size 16 bytes, at32f403a_407_wk_config.o(.text.wk_periph_clock_config))
-<BR><BR>[Stack]<UL><LI>Max Depth = 24<LI>Call Chain = wk_periph_clock_config &rArr; crm_periph_clock_enable
+<P><STRONG><a name="[5f]"></a>wk_debug_config</STRONG> (Thumb, 14 bytes, Stack size 0 bytes, wk_debug.o(.text.wk_debug_config))
+<BR><BR>[Stack]<UL><LI>Max Depth = 16<LI>Call Chain = wk_debug_config &rArr; gpio_pin_remap_config
+</UL>
+<BR>[Calls]<UL><LI><a href="#[76]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;gpio_pin_remap_config
+</UL>
+<BR>[Called By]<UL><LI><a href="#[57]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;main
+</UL>
+
+<P><STRONG><a name="[60]"></a>wk_nvic_config</STRONG> (Thumb, 80 bytes, Stack size 8 bytes, at32f403a_407_wk_config.o(.text.wk_nvic_config))
+<BR><BR>[Stack]<UL><LI>Max Depth = 8<LI>Call Chain = wk_nvic_config
+</UL>
+<BR>[Calls]<UL><LI><a href="#[77]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;nvic_priority_group_config
+</UL>
+<BR>[Called By]<UL><LI><a href="#[57]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;main
+</UL>
+
+<P><STRONG><a name="[5e]"></a>wk_periph_clock_config</STRONG> (Thumb, 122 bytes, Stack size 8 bytes, at32f403a_407_wk_config.o(.text.wk_periph_clock_config))
+<BR><BR>[Stack]<UL><LI>Max Depth = 8<LI>Call Chain = wk_periph_clock_config
 </UL>
 <BR>[Calls]<UL><LI><a href="#[78]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;crm_periph_clock_enable
 </UL>
 <BR>[Called By]<UL><LI><a href="#[57]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;main
 </UL>
 
-<P><STRONG><a name="[62]"></a>wk_system_clock_config</STRONG> (Thumb, 156 bytes, Stack size 16 bytes, at32f403a_407_wk_config.o(.text.wk_system_clock_config))
-<BR><BR>[Stack]<UL><LI>Max Depth = 56<LI>Call Chain = wk_system_clock_config &rArr; system_core_clock_update
+<P><STRONG><a name="[5d]"></a>wk_system_clock_config</STRONG> (Thumb, 210 bytes, Stack size 8 bytes, at32f403a_407_wk_config.o(.text.wk_system_clock_config))
+<BR><BR>[Stack]<UL><LI>Max Depth = 24<LI>Call Chain = wk_system_clock_config &rArr; system_core_clock_update
 </UL>
-<BR>[Calls]<UL><LI><a href="#[6e]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;system_core_clock_update
-<LI><a href="#[5e]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;crm_sysclk_switch_status_get
-<LI><a href="#[81]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;crm_sysclk_switch
-<LI><a href="#[80]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;crm_auto_step_mode_enable
-<LI><a href="#[7f]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;crm_apb1_div_set
-<LI><a href="#[7e]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;crm_apb2_div_set
-<LI><a href="#[7d]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;crm_ahb_div_set
-<LI><a href="#[7c]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;crm_pll_config
+<BR>[Calls]<UL><LI><a href="#[68]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;system_core_clock_update
+<LI><a href="#[69]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;crm_sysclk_switch_status_get
+<LI><a href="#[83]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;crm_sysclk_switch
+<LI><a href="#[82]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;crm_auto_step_mode_enable
+<LI><a href="#[81]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;crm_apb1_div_set
+<LI><a href="#[80]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;crm_apb2_div_set
+<LI><a href="#[7f]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;crm_ahb_div_set
+<LI><a href="#[7e]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;crm_pll_config
+<LI><a href="#[7d]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;crm_hext_stable_wait
+<LI><a href="#[7c]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;crm_clock_source_enable
 <LI><a href="#[7b]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;crm_flag_get
-<LI><a href="#[7a]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;crm_clock_source_enable
+<LI><a href="#[7a]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;pwc_battery_powered_domain_access
+<LI><a href="#[78]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;crm_periph_clock_enable
 <LI><a href="#[79]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;crm_reset
 </UL>
 <BR>[Called By]<UL><LI><a href="#[57]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;main
 </UL>
 
-<P><STRONG><a name="[66]"></a>wk_timebase_init</STRONG> (Thumb, 96 bytes, Stack size 48 bytes, wk_system.o(.text.wk_timebase_init))
-<BR><BR>[Stack]<UL><LI>Max Depth = 96<LI>Call Chain = wk_timebase_init &rArr; crm_clocks_freq_get
+<P><STRONG><a name="[61]"></a>wk_timebase_init</STRONG> (Thumb, 84 bytes, Stack size 32 bytes, wk_system.o(.text.wk_timebase_init))
+<BR><BR>[Stack]<UL><LI>Max Depth = 48<LI>Call Chain = wk_timebase_init &rArr; crm_clocks_freq_get
 </UL>
-<BR>[Calls]<UL><LI><a href="#[84]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;tmr_counter_enable
-<LI><a href="#[83]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;tmr_cnt_dir_set
-<LI><a href="#[82]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;tmr_base_init
-<LI><a href="#[5d]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;crm_clocks_freq_get
-</UL>
-<BR>[Called By]<UL><LI><a href="#[57]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;main
-</UL>
-
-<P><STRONG><a name="[68]"></a>wk_tmr1_init</STRONG> (Thumb, 514 bytes, Stack size 72 bytes, wk_tmr.o(.text.wk_tmr1_init))
-<BR><BR>[Stack]<UL><LI>Max Depth = 100<LI>Call Chain = wk_tmr1_init &rArr; tmr_output_channel_config
-</UL>
-<BR>[Calls]<UL><LI><a href="#[91]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;tmr_output_enable
-<LI><a href="#[90]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;tmr_brkdt_config
-<LI><a href="#[8f]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;tmr_output_channel_immediately_set
-<LI><a href="#[8e]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;tmr_output_channel_buffer_enable
-<LI><a href="#[8d]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;tmr_channel_value_set
-<LI><a href="#[8c]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;tmr_output_channel_config
-<LI><a href="#[8b]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;tmr_primary_mode_select
-<LI><a href="#[8a]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;tmr_sub_sync_mode_set
-<LI><a href="#[89]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;tmr_period_buffer_enable
-<LI><a href="#[88]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;tmr_repetition_counter_set
-<LI><a href="#[87]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;tmr_clock_source_div_set
-<LI><a href="#[86]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;gpio_init
-<LI><a href="#[85]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;gpio_default_para_init
-<LI><a href="#[84]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;tmr_counter_enable
-<LI><a href="#[83]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;tmr_cnt_dir_set
-<LI><a href="#[82]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;tmr_base_init
+<BR>[Calls]<UL><LI><a href="#[86]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;tmr_counter_enable
+<LI><a href="#[85]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;tmr_cnt_dir_set
+<LI><a href="#[84]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;tmr_base_init
+<LI><a href="#[6b]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;crm_clocks_freq_get
 </UL>
 <BR>[Called By]<UL><LI><a href="#[57]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;main
 </UL>
 
-<P><STRONG><a name="[69]"></a>wk_tmr8_init</STRONG> (Thumb, 468 bytes, Stack size 72 bytes, wk_tmr.o(.text.wk_tmr8_init))
-<BR><BR>[Stack]<UL><LI>Max Depth = 100<LI>Call Chain = wk_tmr8_init &rArr; tmr_output_channel_config
+<P><STRONG><a name="[63]"></a>wk_tmr1_init</STRONG> (Thumb, 346 bytes, Stack size 48 bytes, wk_tmr.o(.text.wk_tmr1_init))
+<BR><BR>[Stack]<UL><LI>Max Depth = 64<LI>Call Chain = wk_tmr1_init &rArr; tmr_output_channel_config
 </UL>
-<BR>[Calls]<UL><LI><a href="#[91]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;tmr_output_enable
-<LI><a href="#[90]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;tmr_brkdt_config
-<LI><a href="#[8e]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;tmr_output_channel_buffer_enable
-<LI><a href="#[8d]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;tmr_channel_value_set
-<LI><a href="#[8c]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;tmr_output_channel_config
-<LI><a href="#[8b]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;tmr_primary_mode_select
-<LI><a href="#[8a]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;tmr_sub_sync_mode_set
-<LI><a href="#[89]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;tmr_period_buffer_enable
-<LI><a href="#[88]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;tmr_repetition_counter_set
-<LI><a href="#[87]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;tmr_clock_source_div_set
-<LI><a href="#[86]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;gpio_init
-<LI><a href="#[85]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;gpio_default_para_init
-<LI><a href="#[84]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;tmr_counter_enable
-<LI><a href="#[83]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;tmr_cnt_dir_set
-<LI><a href="#[82]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;tmr_base_init
-</UL>
-<BR>[Called By]<UL><LI><a href="#[57]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;main
-</UL>
-
-<P><STRONG><a name="[67]"></a>wk_uart4_init</STRONG> (Thumb, 170 bytes, Stack size 48 bytes, wk_usart.o(.text.wk_uart4_init))
-<BR><BR>[Stack]<UL><LI>Max Depth = 144<LI>Call Chain = wk_uart4_init &rArr; usart_init &rArr; crm_clocks_freq_get
-</UL>
-<BR>[Calls]<UL><LI><a href="#[96]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;usart_enable
-<LI><a href="#[95]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;usart_hardware_flow_control_set
-<LI><a href="#[94]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;usart_parity_selection_config
-<LI><a href="#[93]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;usart_receiver_enable
-<LI><a href="#[92]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;usart_transmitter_enable
-<LI><a href="#[6f]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;usart_init
-<LI><a href="#[86]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;gpio_init
-<LI><a href="#[85]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;gpio_default_para_init
+<BR>[Calls]<UL><LI><a href="#[93]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;tmr_output_enable
+<LI><a href="#[92]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;tmr_brkdt_config
+<LI><a href="#[91]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;tmr_output_channel_immediately_set
+<LI><a href="#[90]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;tmr_output_channel_buffer_enable
+<LI><a href="#[8f]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;tmr_channel_value_set
+<LI><a href="#[8e]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;tmr_output_channel_config
+<LI><a href="#[8d]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;tmr_primary_mode_select
+<LI><a href="#[8c]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;tmr_sub_sync_mode_set
+<LI><a href="#[8b]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;tmr_period_buffer_enable
+<LI><a href="#[8a]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;tmr_repetition_counter_set
+<LI><a href="#[89]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;tmr_clock_source_div_set
+<LI><a href="#[88]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;gpio_init
+<LI><a href="#[87]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;gpio_default_para_init
+<LI><a href="#[86]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;tmr_counter_enable
+<LI><a href="#[85]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;tmr_cnt_dir_set
+<LI><a href="#[84]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;tmr_base_init
 </UL>
 <BR>[Called By]<UL><LI><a href="#[57]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;main
 </UL>
 
-<P><STRONG><a name="[6b]"></a>wk_usbfs_init</STRONG> (Thumb, 22 bytes, Stack size 16 bytes, wk_usbfs.o(.text.wk_usbfs_init))
-<BR><BR>[Stack]<UL><LI>Max Depth = 52<LI>Call Chain = wk_usbfs_init &rArr; crm_usb_clock_source_select &rArr; crm_hick_sclk_frequency_select &rArr; crm_hick_divider_select
+<P><STRONG><a name="[64]"></a>wk_tmr8_init</STRONG> (Thumb, 304 bytes, Stack size 48 bytes, wk_tmr.o(.text.wk_tmr8_init))
+<BR><BR>[Stack]<UL><LI>Max Depth = 64<LI>Call Chain = wk_tmr8_init &rArr; tmr_output_channel_config
 </UL>
-<BR>[Calls]<UL><LI><a href="#[61]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;crm_usb_clock_source_select
-<LI><a href="#[97]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;crm_usb_interrupt_remapping_set
+<BR>[Calls]<UL><LI><a href="#[93]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;tmr_output_enable
+<LI><a href="#[92]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;tmr_brkdt_config
+<LI><a href="#[90]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;tmr_output_channel_buffer_enable
+<LI><a href="#[8f]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;tmr_channel_value_set
+<LI><a href="#[8e]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;tmr_output_channel_config
+<LI><a href="#[8d]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;tmr_primary_mode_select
+<LI><a href="#[8c]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;tmr_sub_sync_mode_set
+<LI><a href="#[8b]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;tmr_period_buffer_enable
+<LI><a href="#[8a]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;tmr_repetition_counter_set
+<LI><a href="#[89]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;tmr_clock_source_div_set
+<LI><a href="#[88]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;gpio_init
+<LI><a href="#[87]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;gpio_default_para_init
+<LI><a href="#[86]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;tmr_counter_enable
+<LI><a href="#[85]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;tmr_cnt_dir_set
+<LI><a href="#[84]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;tmr_base_init
 </UL>
 <BR>[Called By]<UL><LI><a href="#[57]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;main
 </UL>
 
-<P><STRONG><a name="[9f]"></a>__scatterload_copy</STRONG> (Thumb, 14 bytes, Stack size unknown bytes, handlers.o(i.__scatterload_copy), UNUSED)
+<P><STRONG><a name="[62]"></a>wk_uart4_init</STRONG> (Thumb, 130 bytes, Stack size 24 bytes, wk_usart.o(.text.wk_uart4_init))
+<BR><BR>[Stack]<UL><LI>Max Depth = 88<LI>Call Chain = wk_uart4_init &rArr; usart_init &rArr; crm_clocks_freq_get
+</UL>
+<BR>[Calls]<UL><LI><a href="#[98]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;usart_enable
+<LI><a href="#[97]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;usart_hardware_flow_control_set
+<LI><a href="#[96]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;usart_parity_selection_config
+<LI><a href="#[95]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;usart_receiver_enable
+<LI><a href="#[94]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;usart_transmitter_enable
+<LI><a href="#[6a]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;usart_init
+<LI><a href="#[88]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;gpio_init
+<LI><a href="#[87]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;gpio_default_para_init
+</UL>
+<BR>[Called By]<UL><LI><a href="#[57]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;main
+</UL>
 
-<P><STRONG><a name="[a0]"></a>__scatterload_null</STRONG> (Thumb, 2 bytes, Stack size unknown bytes, handlers.o(i.__scatterload_null), UNUSED)
+<P><STRONG><a name="[66]"></a>wk_usbfs_init</STRONG> (Thumb, 18 bytes, Stack size 8 bytes, wk_usbfs.o(.text.wk_usbfs_init))
+<BR><BR>[Stack]<UL><LI>Max Depth = 8<LI>Call Chain = wk_usbfs_init
+</UL>
+<BR>[Calls]<UL><LI><a href="#[9a]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;crm_usb_clock_source_select
+<LI><a href="#[99]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;crm_usb_interrupt_remapping_set
+</UL>
+<BR>[Called By]<UL><LI><a href="#[57]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;main
+</UL>
 
-<P><STRONG><a name="[a1]"></a>__scatterload_zeroinit</STRONG> (Thumb, 14 bytes, Stack size unknown bytes, handlers.o(i.__scatterload_zeroinit), UNUSED)
+<P><STRONG><a name="[a2]"></a>__scatterload_copy</STRONG> (Thumb, 14 bytes, Stack size unknown bytes, handlers.o(i.__scatterload_copy), UNUSED)
+
+<P><STRONG><a name="[a3]"></a>__scatterload_null</STRONG> (Thumb, 2 bytes, Stack size unknown bytes, handlers.o(i.__scatterload_null), UNUSED)
+
+<P><STRONG><a name="[a4]"></a>__scatterload_zeroinit</STRONG> (Thumb, 14 bytes, Stack size unknown bytes, handlers.o(i.__scatterload_zeroinit), UNUSED)
 <P>
 <H3>
 Local Symbols
-</H3>
-<P><STRONG><a name="[75]"></a>__NVIC_GetPriorityGrouping</STRONG> (Thumb, 16 bytes, Stack size 0 bytes, at32f403a_407_wk_config.o(.text.__NVIC_GetPriorityGrouping))
-<BR><BR>[Called By]<UL><LI><a href="#[65]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;wk_nvic_config
-</UL>
-
-<P><STRONG><a name="[76]"></a>NVIC_EncodePriority</STRONG> (Thumb, 108 bytes, Stack size 32 bytes, at32f403a_407_wk_config.o(.text.NVIC_EncodePriority))
-<BR><BR>[Stack]<UL><LI>Max Depth = 32<LI>Call Chain = NVIC_EncodePriority
-</UL>
-<BR>[Called By]<UL><LI><a href="#[65]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;wk_nvic_config
-</UL>
-
-<P><STRONG><a name="[77]"></a>__NVIC_SetPriority</STRONG> (Thumb, 66 bytes, Stack size 8 bytes, at32f403a_407_wk_config.o(.text.__NVIC_SetPriority))
-<BR><BR>[Stack]<UL><LI>Max Depth = 8<LI>Call Chain = __NVIC_SetPriority
-</UL>
-<BR>[Called By]<UL><LI><a href="#[65]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;wk_nvic_config
-</UL>
-
-<P><STRONG><a name="[6d]"></a>__NVIC_SetPriorityGrouping</STRONG> (Thumb, 60 bytes, Stack size 12 bytes, at32f403a_407_misc.o(.text.__NVIC_SetPriorityGrouping))
-<BR><BR>[Stack]<UL><LI>Max Depth = 12<LI>Call Chain = __NVIC_SetPriorityGrouping
-</UL>
-<BR>[Called By]<UL><LI><a href="#[6c]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;nvic_priority_group_config
-</UL>
-<P>
+</H3><P>
 <H3>
 Undefined Global Symbols
 </H3><HR></body></html>

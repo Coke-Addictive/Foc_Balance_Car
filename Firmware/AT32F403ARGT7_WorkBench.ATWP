@@ -13,6 +13,21 @@
             <ModeSub name="ACC_State" value="TRUE"/>
         </Mode>
     </ACC>
+    <CRC>
+        <Mode>
+            <ModeSub name="CRC_State" value="TRUE"/>
+        </Mode>
+    </CRC>
+    <CRM>
+        <Mode>
+            <ModeSub name="HEXT" value="HEXT-External-Oscillator"/>
+            <ModeSub name="LEXT" value="LEXT-External-Oscillator"/>
+        </Mode>
+        <Parameters>
+            <ParametersSub name="HEXT" value="HEXT_CRYSTAL"/>
+            <ParametersSub name="LEXT" value="LEXT_CRYSTAL"/>
+        </Parameters>
+    </CRM>
     <DEBUG>
         <Mode>
             <ModeSub name="Debug interface" value="SWD"/>
@@ -98,12 +113,12 @@
         </Signal>
     </GPIO>
     <ClockConfiguration>
-        <rtcsel>0</rtcsel>
+        <rtcsel>1</rtcsel>
         <hext>8.000000</hext>
         <hextdiv>2</hextdiv>
         <pllhextdiv>0</pllhextdiv>
-        <pllrcs>1</pllrcs>
-        <pllmult>60</pllmult>
+        <pllrcs>0</pllrcs>
+        <pllmult>30</pllmult>
         <sclkselect>1</sclkselect>
         <ahbdiv>1</ahbdiv>
         <apb1div>2</apb1div>
@@ -117,6 +132,10 @@
         <systicsel>8</systicsel>
     </ClockConfiguration>
     <PINInfo>
+        <PinSub pinname="PC14" signalname="CRM_LEXT_IN" signaltype="2"/>
+        <PinSub pinname="PC15" signalname="CRM_LEXT_OUT" signaltype="2"/>
+        <PinSub pinname="PD0/HEXT_IN" signalname="CRM_HEXT_IN" signaltype="2"/>
+        <PinSub pinname="PD1/HEXT_OUT" signalname="CRM_HEXT_OUT" signaltype="2"/>
         <PinSub pinname="PC6" signalname="TMR8_CH1" signaltype="2"/>
         <PinSub pinname="PC7" signalname="TMR8_CH2" signaltype="2"/>
         <PinSub pinname="PC8" signalname="TMR8_CH3" signaltype="2"/>
@@ -139,7 +158,7 @@
         <KeepUserCode>true</KeepUserCode>
         <NotUsedPinAnalog>false</NotUsedPinAnalog>
         <CodeSplitIP>true</CodeSplitIP>
-        <AddNecessaryFileFlag>true</AddNecessaryFileFlag>
+        <AddNecessaryFileFlag>false</AddNecessaryFileFlag>
         <DeletePriviousFiles>true</DeletePriviousFiles>
         <MinHeapSize>0x200</MinHeapSize>
         <MinStackSize>0x400</MinStackSize>
@@ -157,5 +176,6 @@
         <RankSub RankNum="63" FixPosFlag="FALSE" FuncName="wk_tmr8_init" InstanceName="TMR8" CodeSection="tmr8 function" MainDoNotCallFlag="FALSE"/>
         <RankSub RankNum="70" FixPosFlag="FALSE" FuncName="wk_acc_init" InstanceName="ACC" CodeSection="acc function" MainDoNotCallFlag="FALSE"/>
         <RankSub RankNum="71" FixPosFlag="FALSE" FuncName="wk_usbfs_init" InstanceName="USBFS" CodeSection="usbfs function" MainDoNotCallFlag="FALSE"/>
+        <RankSub RankNum="75" FixPosFlag="FALSE" FuncName="wk_crc_init" InstanceName="CRC" CodeSection="crc function" MainDoNotCallFlag="FALSE"/>
     </FunctionRankInfo>
 </Root>

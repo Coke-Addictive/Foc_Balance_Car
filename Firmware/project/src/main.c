@@ -15,6 +15,7 @@
 /* Includes ------------------------------------------------------------------*/
 #include "at32f403a_407_wk_config.h"
 #include "wk_acc.h"
+#include "wk_crc.h"
 #include "wk_debug.h"
 #include "wk_tmr.h"
 #include "wk_usart.h"
@@ -99,6 +100,9 @@ int main(void)
 
   /* init usbfs function. */
   wk_usbfs_init();
+
+  /* init crc function. */
+  wk_crc_init();
 
   /* add user code begin 2 */
 
